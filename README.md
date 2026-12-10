@@ -29,6 +29,8 @@
 >
 > This repository is released under the [MIT Licence](LICENSE). See the licence for the full terms.
 
+**Live demo:** <https://govuk-frontend-example-dotnet-wktjy6gueq-nw.a.run.app/>
+
 **C# / ASP.NET Core / .NET 10** example of a **GDS-compliant** government frontend. Razor Pages render HTML with a native C# port of **[GOV.UK Frontend](https://frontend.design-system.service.gov.uk/) 6.5.1**. **No** React, Vue, Angular, Svelte, or Blazor for UI, and **no** Node at request time. Official fixtures are the HTML contract: the C# renderers match every fixture `html`.
 
 The site is a public demonstration. It includes a component catalogue and a **fictional** “Apply for a fishing rod licence” journey. It does not issue a real licence. Search engines are asked not to index it. See [`docs/tech-stack.md`](docs/tech-stack.md), [`docs/fishing-rod-licence.md`](docs/fishing-rod-licence.md), and [`docs/hosting.md`](docs/hosting.md).
